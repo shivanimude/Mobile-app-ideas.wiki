@@ -23,7 +23,7 @@ If meeting new people is something you struggle with, Meet-A-Friend is an app fo
 The [Millennial Guide](https://www.mymillennialguide.com/) helps millennials make their dreams come true without going into debt. It offers valuable information about how to start a side hustle or create passive income streams through blogging or other methods that don't require as much up-front capital as starting a business would. If becoming financially stable is important to you, then this is the app for you!
 
 
-**4. The fitness app **
+**4. The fitness app**
 
 Do you have a passion for fitness but just don't have the motivation to work out? Well, then this app is perfect for you! It's a subscription that gives you personal training sessions from your phone. All the workouts are based on your goals and can be done anytime and anywhere.
 
